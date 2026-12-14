@@ -220,7 +220,22 @@
   .song .w { font-family: var(--mono); font-size: 11px; letter-spacing: .1em; color: var(--cyan); white-space: nowrap; }
   .alt { display: flex; align-items: center; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; color: var(--text-dim); font-family: var(--mono); font-size: 11px; }
   .alt:hover { color: var(--cyan); border-color: var(--cyan); }
-  #songs { scroll-margin-top: 56px; }
+  #songs { scroll-margin-top: 72px; }
+
+  /* ---- two-column layout ---- */
+  .wrap.wide { max-width: 1180px; }
+  .cols { display: grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap: 48px; align-items: start; }
+  .cols.even { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+  .cols .portrait { width: 96px; height: 96px; }
+  .cols .dossier { padding: 22px; }
+  .row { margin-bottom: 6px; }
+  .song { padding: 9px 14px; font-size: 15px; border-radius: 6px; }
+  .alt { padding: 0 10px; border-radius: 6px; font-size: 10px; }
+  @media (max-width: 900px) {
+    .cols, .cols.even { grid-template-columns: 1fr; gap: 56px; }
+    .col-songs { order: -1; }
+    .cols .portrait { width: 100%; height: auto; }
+  }
 </style>
 </head>
 <body>
@@ -251,76 +266,56 @@
   </div>
 </header>
 
-<section id="songs">
-  <div class="wrap">
-    <div class="kicker">Songs</div>
-    <h2>Tap a Song to Play It</h2>
-    <div class="songs">
-<!-- SONGS:START -->
-<div class="rel">Newest</div>
-<div class="row"><a class="song first" href="https://www.youtube.com/watch?v=Kjn2s8j4Wj0"><span class="t">Waiting Up for Us</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/5cG730AORj3PyVdD5cRG3H" aria-label="Waiting Up for Us on Spotify">Spotify</a></div>
-<div class="rel">Midnight</div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=j54JhhSMvz8"><span class="t">Civic Rhythm Block</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/4I0JgGhRM0EGg8yo1oczlO" aria-label="Civic Rhythm Block on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=Fjt8Gx9YA3g"><span class="t">Prefecture, Way Past Curfew</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/3BSZ0LIoOyJ9q8uKrmH9iL" aria-label="Prefecture, Way Past Curfew on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=9NbxAB_3iCk"><span class="t">Soft Broadcast on Repeat</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/1ytyWu9ES06lbn9P6zaeHb" aria-label="Soft Broadcast on Repeat on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=m09okTt9r4U"><span class="t">Access Hall Hollow</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/6mCPBq9i6QNuCrvetNROWx" aria-label="Access Hall Hollow on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=CehnqxqhAl4"><span class="t">Concourse Mall</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/5mGp29wMxWJa4W4K0HiAXb" aria-label="Concourse Mall on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=mMzw6ZKn2TU"><span class="t">Counter Signal</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/0aXu9nLf4wzurPR1QoU4UO" aria-label="Counter Signal on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=3pICCWz6M0g"><span class="t">Archive, After Midnight Though</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/2tv1ICkNiZHJMJ451a0ruc" aria-label="Archive, After Midnight Though on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=4tYyKRImtCQ"><span class="t">Twilight Prime, Going Home</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/6PaX9ifP1zpeJU9VYTFGT3" aria-label="Twilight Prime, Going Home on Spotify">Spotify</a></div>
-<div class="rel">Dusk</div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=vf7DKkXV65w"><span class="t">Rhythmix Prime by Night</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/6zrahrik2lJ6jK8RDMJHfQ" aria-label="Rhythmix Prime by Night on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://open.spotify.com/track/1e0EhmQYuGF3MUi98xtdxA"><span class="t">Late Night Channel Drift</span><span class="w">&#9654; Spotify</span></a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=0DIlYzI4vT4"><span class="t">Soft Rewind</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/31WoRKLSeItCDY2PQWbg2h" aria-label="Soft Rewind on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=xEeLUSElQPw"><span class="t">Civic Central N</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/2ob4BatOKGBJPFJvkwpMZY" aria-label="Civic Central N on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=V8cPZ9z61rM"><span class="t">Civic Central S</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/0VXp4nQHBP45dLAkYa6aik" aria-label="Civic Central S on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=M1c7r-O_y4c"><span class="t">Signal Observation</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/2pCUJAI7XdPgPzd5MNogvu" aria-label="Signal Observation on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=G_ht0D801Ps"><span class="t">Skylight Atrium Keys</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/37SsU3qaeyB20ZEvnPLx0Y" aria-label="Skylight Atrium Keys on Spotify">Spotify</a></div>
-<div class="rel">Midday</div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=7nNgfzxcXoA"><span class="t">Sealed Access</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/44VprlYnFZx3dv4ciV5Cs0" aria-label="Sealed Access on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=LePLc2sAY_4"><span class="t">Signal State</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/1JNt5FItUpJ71nk9tGpM9Q" aria-label="Signal State on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=3s2fpTezTvM"><span class="t">Central Was Always Ours</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/7HYMJX5COFxxseTMx0mqit" aria-label="Central Was Always Ours on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=JjtY117kVu4"><span class="t">Prefecture After Hours</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/3shRLqawKgQrgX0E8xlblN" aria-label="Prefecture After Hours on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=GdRS5K4LL9g"><span class="t">Sector 9 Opposition</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/2qRvooDctxkaXvlhzW4zZT" aria-label="Sector 9 Opposition on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=CLzrea72F5I"><span class="t">Access Hall Bloom</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/2mcDmaj5yzOGyhbI3JXT92" aria-label="Access Hall Bloom on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=Fgu43x5BwRw"><span class="t">Level Four Concourse</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/0BcC7A4OxzB1ny4bG2O0io" aria-label="Level Four Concourse on Spotify">Spotify</a></div>
-<div class="rel">Dawn</div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=OJREy_ADMhI"><span class="t">Rhythmix Prime at Dawn</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/7HtU8Q4nryaYXZctJlGuiW" aria-label="Rhythmix Prime at Dawn on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=pfPCk84fy8g"><span class="t">Glide Corridor</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/4obacwgMxjBqKHiUQGNcFh" aria-label="Glide Corridor on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=_rongzGORgs"><span class="t">Soft Broadcast Still Playing</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/1LJXsntNz2DD5MTtora7EM" aria-label="Soft Broadcast Still Playing on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=PWbisc3hZG8"><span class="t">Lower Bay Archive</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/38wTrSGdiPBgc5h4uIajT4" aria-label="Lower Bay Archive on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=LeWEe-X9e5s"><span class="t">Civic Surge</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/5Tmn6v1LwRoZRz1JSXE7fi" aria-label="Civic Surge on Spotify">Spotify</a></div>
-<div class="row"><a class="song" href="https://www.youtube.com/watch?v=cmOrtDaUC1c"><span class="t">Morning Channel Drift</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/3RqUQsuLp7uZ0HpYpzuGRO" aria-label="Morning Channel Drift on Spotify">Spotify</a></div>
-<!-- SONGS:END -->
-    </div>
-  </div>
-</section>
-
 <section id="transmissions">
-  <div class="wrap">
+  <div class="wrap wide">
+    <div class="cols">
+      <div class="col-media">
     <div class="kicker">Transmissions</div>
     <h2>Archive Playback</h2>
     <p class="dim">Broadcasts recovered from the voyage. Sourced from aging tape, duplicated by hand, transmitted on a channel that was supposed to be dead.</p>
-
-    <div class="player-frame">
-      <div class="player-label"><span>Broadcast feed · all recovered tracks</span><span>SRC: SoundCloud</span></div>
-      <iframe title="MetroTech on SoundCloud" height="450" allow="autoplay"
-        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/434672856&color=%235fd4d0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
-    </div>
 
     <div class="player-frame">
       <div class="player-label"><span>Visual feed · recovered footage</span><span>SRC: YouTube</span></div>
       <iframe title="MetroTech on YouTube" height="420" src="https://www.youtube-nocookie.com/embed/videoseries?list=UUOn2l3aA8p4enk5Kqt1bEFw" allowfullscreen></iframe>
     </div>
 
-    <p class="dim" style="font-family:var(--mono);font-size:12px;letter-spacing:.1em;">
-      ALSO BROADCASTING VIA: <a href="https://soundcloud.com/metrotech-band">SoundCloud</a> · <a href="https://open.spotify.com/artist/3deUcQwpHUuevFFUB79Mas">Spotify</a> · <a href="https://www.youtube.com/@MetroTech-Station">YouTube</a>
-    </p>
+    <div class="player-frame">
+      <div class="player-label"><span>Broadcast feed · all recovered tracks</span><span>SRC: SoundCloud</span></div>
+      <iframe title="MetroTech on SoundCloud" height="450" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/434672856&color=%235fd4d0&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"></iframe>
+    </div>
+      </div>
+      <div class="col-songs" id="songs">
+    <div class="kicker">Songs</div>
+    <h2>Tap a Song to Play It</h2>
+    <div class="songs">
+<!-- SONGS:START -->
+<div class="row"><a class="song first" href="https://www.youtube.com/watch?v=GdRS5K4LL9g"><span class="t">Sector 9 Opposition</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/2qRvooDctxkaXvlhzW4zZT" aria-label="Sector 9 Opposition on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=3s2fpTezTvM"><span class="t">Central Was Always Ours</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/7HYMJX5COFxxseTMx0mqit" aria-label="Central Was Always Ours on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=9NbxAB_3iCk"><span class="t">Soft Broadcast on Repeat</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/1ytyWu9ES06lbn9P6zaeHb" aria-label="Soft Broadcast on Repeat on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=G_ht0D801Ps"><span class="t">Skylight Atrium Keys</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/37SsU3qaeyB20ZEvnPLx0Y" aria-label="Skylight Atrium Keys on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=j54JhhSMvz8"><span class="t">Civic Rhythm Block</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/4I0JgGhRM0EGg8yo1oczlO" aria-label="Civic Rhythm Block on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=OJREy_ADMhI"><span class="t">Rhythmix Prime at Dawn</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/7HtU8Q4nryaYXZctJlGuiW" aria-label="Rhythmix Prime at Dawn on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=Fjt8Gx9YA3g"><span class="t">Prefecture, Way Past Curfew</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/3BSZ0LIoOyJ9q8uKrmH9iL" aria-label="Prefecture, Way Past Curfew on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=mMzw6ZKn2TU"><span class="t">Counter Signal</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/0aXu9nLf4wzurPR1QoU4UO" aria-label="Counter Signal on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://open.spotify.com/track/1e0EhmQYuGF3MUi98xtdxA"><span class="t">Late Night Channel Drift</span><span class="w">&#9654; Spotify</span></a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=pfPCk84fy8g"><span class="t">Glide Corridor</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/4obacwgMxjBqKHiUQGNcFh" aria-label="Glide Corridor on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=M1c7r-O_y4c"><span class="t">Signal Observation</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/2pCUJAI7XdPgPzd5MNogvu" aria-label="Signal Observation on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=CehnqxqhAl4"><span class="t">Concourse Mall</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/5mGp29wMxWJa4W4K0HiAXb" aria-label="Concourse Mall on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=m09okTt9r4U"><span class="t">Access Hall Hollow</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/6mCPBq9i6QNuCrvetNROWx" aria-label="Access Hall Hollow on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=4tYyKRImtCQ"><span class="t">Twilight Prime, Going Home</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/6PaX9ifP1zpeJU9VYTFGT3" aria-label="Twilight Prime, Going Home on Spotify">Spotify</a></div>
+<div class="row"><a class="song" href="https://www.youtube.com/watch?v=cmOrtDaUC1c"><span class="t">Morning Channel Drift</span><span class="w">&#9654; YouTube</span></a><a class="alt" href="https://open.spotify.com/track/3RqUQsuLp7uZ0HpYpzuGRO" aria-label="Morning Channel Drift on Spotify">Spotify</a></div>
+<!-- SONGS:END -->
+    </div>
+      </div>
+    </div>
   </div>
 </section>
 
 <section id="story">
-  <div class="wrap">
+  <div class="wrap wide">
+    <div class="cols even">
+      <div class="col-story">
     <div class="kicker">The Story</div>
     <h2>A City That Sings To Itself</h2>
     <p>MetroTech is an audio-visual fiction about three young women aboard an evacuation city-ship on the long voyage back to Earth, the world they fled as teenagers when the crisis came.</p>
@@ -330,11 +325,8 @@
     <p class="dim" style="font-family:var(--mono);font-size:12px;letter-spacing:.1em;">
       <a href="history.html">Full city archive: ten districts, the transit line, and where the girls met →</a>
     </p>
-  </div>
-</section>
-
-<section id="ensemble">
-  <div class="wrap">
+      </div>
+      <div class="col-ensemble" id="ensemble">
     <div class="kicker">Crew Records</div>
     <h2>The Ensemble</h2>
 
@@ -375,6 +367,8 @@
     </div>
 
     <p class="dim" style="font-family:var(--mono);font-size:12px;letter-spacing:.1em;">VISUAL RECORDS: recovered.</p>
+      </div>
+    </div>
   </div>
 </section>
 
