@@ -236,6 +236,8 @@
     .col-songs { order: -1; }
     .cols .portrait { width: 100%; height: auto; }
   }
+  .with-logo { display: flex; align-items: center; gap: 14px; }
+  .h2-logo { width: 40px; height: auto; filter: drop-shadow(0 0 14px rgba(95,212,208,.25)); }
 </style>
 </head>
 <body>
@@ -258,11 +260,9 @@
 
 <header>
   <div class="wrap">
-    <img class="logo-mark" src="images/mt-logo.png" alt="MetroTech logo">
     <div class="signal-tag"><span class="live">●</span> signal acquired, channel 7 · archive playback</div>
     <h1>MetroTech<span class="jp">メトロテック</span></h1>
     <p class="oneliner">Recovered transmissions from a band that spent the voyage home remembering.</p>
-    <div class="hero-cta"><a class="btn" href="#songs">Tune In</a></div>
   </div>
 </header>
 
@@ -271,7 +271,7 @@
     <div class="cols">
       <div class="col-media">
     <div class="kicker">Transmissions</div>
-    <h2>Archive Playback</h2>
+    <h2 class="with-logo"><img class="h2-logo" src="images/mt-logo.png" alt="MetroTech logo">Archive Playback</h2>
     <p class="dim">Broadcasts recovered from the voyage. Sourced from aging tape, duplicated by hand, transmitted on a channel that was supposed to be dead.</p>
 
     <div class="player-frame">
